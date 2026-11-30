@@ -1,0 +1,23 @@
+# Dependencies for NGC2477_star_detection_with_gaia_2026_11_29_fixed_v2.ipynb
+# Install with: python -m pip install -r requirement.txt
+# Python 3.12 or 3.13 is recommended.
+# Direct package versions checked in a clean Python 3.12 environment.
+
+# Scientific analysis and image photometry
+numpy==2.5.5
+pandas==2.3.3
+scipy==1.18.1
+astropy==8.0.3
+# Version 3 supplies the DAOStarFinder n_pixels column used in Section 5.
+photutils==3.1.1
+scikit-learn==1.9.1
+
+# Plotting and archive access
+matplotlib==3.11.2
+plotly==7.2.0
+requests==2.34.2
+
+# Notebook execution and inline figure display
+jupyterlab==4.6.6
+ipykernel==7.4.0
+nbformat==5.11.1
